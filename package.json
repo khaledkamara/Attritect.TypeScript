@@ -1,0 +1,22 @@
+{
+  "name": "attritect-ts",
+  "version": "0.1.0",
+  "description": "A TypeScript port of the Attritect page model engine: one decorated class per screen, one engine for queries, validation, permissions and tenancy.",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test \"dist/tests/*.test.js\"",
+    "check": "npm run build && node dist/examples/pools/check.js",
+    "example": "npm run build && node dist/examples/pools/server.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "~5.9.3"
+  }
+}
